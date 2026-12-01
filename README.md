@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 62 | 31 | 27 | 4 |
+| 63 | 31 | 28 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 41 |
+| 1 days | 6 days | 42 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-16 | 3 |
 | 2026-10-17 | 3 |
 | 2026-10-18 | 1 |
 | 2026-10-20 | 1 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-11-13 | 1 |
 | 2026-11-15 | 1 |
 | 2026-11-29 | 1 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 26 | 42% |
+| Array | 26 | 41% |
 | Database | 18 | 29% |
 | Binary Search | 13 | 21% |
-| String | 11 | 18% |
-| Hash Table | 9 | 15% |
-| Math | 9 | 15% |
+| String | 11 | 17% |
+| Hash Table | 9 | 14% |
+| Math | 9 | 14% |
 | Sorting | 7 | 11% |
 | Dynamic Programming | 6 | 10% |
 | Heap (Priority Queue) | 5 | 8% |
@@ -52,8 +52,8 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 52 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 15 |
-| [Binary Search Tree](Topics/binary-search-tree/) | 1 |
-| [Binary Tree](Topics/binary-tree/) | 3 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 2 |
+| [Binary Tree](Topics/binary-tree/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [bracket-sequences](Topics/bracket-sequences/) | 0 |
@@ -63,7 +63,7 @@ Contains topicwise list of solved problems.
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Counting](Topics/counting/) | 5 |
 | [Database](Topics/database/) | 20 |
-| [Depth-First Search](Topics/depth-first-search/) | 4 |
+| [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 17 |
@@ -100,7 +100,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 31 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
-| [Tree](Topics/tree/) | 4 |
+| [Tree](Topics/tree/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
