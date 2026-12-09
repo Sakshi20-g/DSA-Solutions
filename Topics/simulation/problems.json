@@ -2,10 +2,31 @@
   "version": 1,
   "topic": {
     "slug": "simulation",
-    "name": "Simulation"
+    "name": "Simulation",
+    "tagId": "61055"
   },
-  "updatedAt": "2026-09-20T04:14:13.719Z",
+  "updatedAt": "2026-12-09T17:47:41.377Z",
   "problems": [
+    {
+      "frontendId": "59",
+      "title": "Spiral Matrix II",
+      "slug": "spiral-matrix-ii",
+      "problemName": "0059-spiral-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix-ii/",
+      "folderPath": "0059-spiral-matrix-ii/",
+      "readmePath": "0059-spiral-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0059-spiral-matrix-ii.cpp",
+          "path": "0059-spiral-matrix-ii/0059-spiral-matrix-ii.cpp",
+          "sha": "45a355bc7d1a0efb5b467981006577f11822ce35",
+          "lastSyncedAt": "2026-12-09T17:47:41.377Z"
+        }
+      ]
+    },
     {
       "frontendId": "67",
       "title": "Add Binary",
