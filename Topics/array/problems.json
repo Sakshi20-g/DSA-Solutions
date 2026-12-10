@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T17:47:41.377Z",
+  "updatedAt": "2026-12-10T07:58:36.241Z",
   "problems": [
     {
       "frontendId": "16",
@@ -724,6 +724,26 @@
           "path": "1944-number-of-visible-people-in-a-queue/1944-number-of-visible-people-in-a-queue.cpp",
           "sha": "5a77471e5a3478718de8dd4ec6ccb7e29b035770",
           "lastSyncedAt": "2026-08-18T17:05:22.763Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "2295-replace-elements-in-an-array/",
+      "readmePath": "2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2295-replace-elements-in-an-array.cpp",
+          "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.cpp",
+          "sha": "eda8c8fe145993fd524b8ad86066f5dd5d6ebe53",
+          "lastSyncedAt": "2026-12-10T07:58:36.241Z"
         }
       ]
     },
