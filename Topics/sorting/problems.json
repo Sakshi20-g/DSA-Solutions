@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-13T14:06:44.819Z",
+  "updatedAt": "2026-12-12T15:11:09.889Z",
   "problems": [
     {
       "frontendId": "16",
@@ -24,6 +24,26 @@
           "path": "0016-3sum-closest/0016-3sum-closest.cpp",
           "sha": "a52c2dca14374d3559b533c0428ac2b89fcef9c5",
           "lastSyncedAt": "2026-08-30T03:58:51.632Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "47",
+      "title": "Permutations II",
+      "slug": "permutations-ii",
+      "problemName": "0047-permutations-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations-ii/",
+      "folderPath": "0047-permutations-ii/",
+      "readmePath": "0047-permutations-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0047-permutations-ii.cpp",
+          "path": "0047-permutations-ii/0047-permutations-ii.cpp",
+          "sha": "641419356bb9f590adf7194d74ea5a9c13126e59",
+          "lastSyncedAt": "2026-12-12T15:11:09.889Z"
         }
       ]
     },
