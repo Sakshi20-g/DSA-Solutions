@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-11-01T18:07:29.723Z",
+  "updatedAt": "2026-12-12T15:11:09.889Z",
   "problems": [
     {
       "frontendId": "17",
@@ -24,6 +24,26 @@
           "path": "0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.cpp",
           "sha": "adfc9e35976490f4c2a734f38d2140abb4bd84de",
           "lastSyncedAt": "2026-11-01T18:07:29.723Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "47",
+      "title": "Permutations II",
+      "slug": "permutations-ii",
+      "problemName": "0047-permutations-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations-ii/",
+      "folderPath": "0047-permutations-ii/",
+      "readmePath": "0047-permutations-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0047-permutations-ii.cpp",
+          "path": "0047-permutations-ii/0047-permutations-ii.cpp",
+          "sha": "641419356bb9f590adf7194d74ea5a9c13126e59",
+          "lastSyncedAt": "2026-12-12T15:11:09.889Z"
         }
       ]
     },
