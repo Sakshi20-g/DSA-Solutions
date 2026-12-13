@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-15T02:05:42.320Z",
+  "updatedAt": "2026-12-13T16:30:55.620Z",
   "problems": [
     {
       "frontendId": "17",
@@ -484,6 +484,26 @@
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.cpp",
           "sha": "372dec97bf3c4aee640aff9d69126c1b72ee62d2",
           "lastSyncedAt": "2026-10-09T18:52:49.798Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1844",
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "problemName": "1844-replace-all-digits-with-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+      "folderPath": "1844-replace-all-digits-with-characters/",
+      "readmePath": "1844-replace-all-digits-with-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1844-replace-all-digits-with-characters.cpp",
+          "path": "1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.cpp",
+          "sha": "31c08c62aaa216990b36fc10e5ad4c8b545a47b2",
+          "lastSyncedAt": "2026-12-13T16:30:55.620Z"
         }
       ]
     },
