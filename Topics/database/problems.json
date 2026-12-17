@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-17T11:40:25.509Z",
+  "updatedAt": "2026-12-17T18:08:36.407Z",
   "problems": [
     {
       "frontendId": "550",
@@ -424,6 +424,26 @@
           "path": "1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql",
           "sha": "2d1359536622e2c2d9c712f51a971d60841e81c5",
           "lastSyncedAt": "2026-10-19T17:41:48.600Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1789",
+      "title": "Primary Department for Each Employee",
+      "slug": "primary-department-for-each-employee",
+      "problemName": "1789-primary-department-for-each-employee",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/primary-department-for-each-employee/",
+      "folderPath": "1789-primary-department-for-each-employee/",
+      "readmePath": "1789-primary-department-for-each-employee/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1789-primary-department-for-each-employee.sql",
+          "path": "1789-primary-department-for-each-employee/1789-primary-department-for-each-employee.sql",
+          "sha": "e39d11915ca6284fcd4c5680fa1e6304f13a6d65",
+          "lastSyncedAt": "2026-12-17T18:08:36.407Z"
         }
       ]
     },
