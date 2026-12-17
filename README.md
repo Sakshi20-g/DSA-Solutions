@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 66 | 31 | 31 | 4 |
+| 68 | 33 | 31 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 45 |
+| 1 days | 6 days | 47 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-23 | 2 |
-| 2026-10-24 | 3 |
 | 2026-10-25 | 3 |
 | 2026-10-27 | 1 |
 | 2026-10-30 | 1 |
@@ -29,21 +27,23 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 44% |
-| Database | 18 | 27% |
-| Binary Search | 13 | 20% |
-| String | 11 | 17% |
+| Array | 29 | 43% |
+| Database | 19 | 28% |
+| Binary Search | 13 | 19% |
+| String | 12 | 18% |
 | Hash Table | 10 | 15% |
-| Math | 9 | 14% |
+| Math | 9 | 13% |
 | Sorting | 8 | 12% |
 | Dynamic Programming | 6 | 9% |
-| Heap (Priority Queue) | 5 | 8% |
-| Two Pointers | 5 | 8% |
+| Heap (Priority Queue) | 5 | 7% |
+| Two Pointers | 5 | 7% |
 
 ## Topics
 
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Counting](Topics/counting/) | 5 |
-| [Database](Topics/database/) | 20 |
+| [Database](Topics/database/) | 21 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
@@ -97,7 +97,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 31 |
+| [String](Topics/string/) | 32 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Tree](Topics/tree/) | 5 |
